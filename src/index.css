@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.stroked-text {
+    color: #185b29;
+    -webkit-text-stroke: 1px #0e0e0e; /* amber-400 */
+    font-size: 2.25rem; /* 36px for text-3xl */
+    font-weight: bold;
+  }
+  
